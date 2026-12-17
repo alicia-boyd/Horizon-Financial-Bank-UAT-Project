@@ -4,7 +4,11 @@
 **Business Systems Analysis | UAT | Banking Technology | AI-Assisted Automation**
 
 **Author:** Alicia Boyd — Business Systems Analyst
+## Live Interactive Demo
 
+[Launch Horizon UAT Assistant v2.2](https://alicia-boyd.github.io/Horizon-Financial-Bank-UAT-Project/horizon-uat-assistant-v2.2.html)
+
+Explore the executive dashboard, requirements traceability, UAT execution, defect management, sandbox testing and release governance.
 ## Project Overview
 
 Horizon Financial Bank is an independent, fictional banking technology portfolio case study demonstrating the end-to-end business systems analysis and User Acceptance Testing (UAT) lifecycle.
