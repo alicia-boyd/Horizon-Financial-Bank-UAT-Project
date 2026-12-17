@@ -80,7 +80,7 @@ All ten documented requirements are mapped to at least one planned test case. Re
 
 ## Interactive UAT Automation Prototype
 
-The Horizon UAT Assistant v2.2 is a standalone HTML, CSS and JavaScript application developed with AI assistance.
+[Launch Interactive Horizon UAT Assistant v2.2](https://alicia-boyd.github.io/Horizon-Financial-Bank-UAT-Project/horizon-uat-assistant-v2.2.html)
 
 ### Application Features
 
